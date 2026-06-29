@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Projects — Putri Awaliyah Rahmah</title>
+<meta name="description" content="Dashboards, sales forecasting systems, and front-end projects built by Putri Awaliyah Rahmah." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+
+<header class="topbar">
+  <a href="index.html" class="brand">the<em> Portfolio</em></a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <nav class="nav" id="primaryNav">
+    <a href="index.html">Home</a>
+    <a href="project.html" class="active">Projects</a>
+    <a href="profile.html">About</a>
+    <a href="profile.html#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="page-header container reveal">
+    <p class="eyebrow">Portfolio</p>
+    <h1>Things I've built</h1>
+    <p>Dashboards, forecasting systems, and front-end projects — each one built end-to-end, from raw data to a finished interface.</p>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="projects-list">
+
+        <article class="case-card reveal">
+          <div class="case-media" data-preview="preview4">
+            <img src="assets/Sigmapro1.png" alt="SIGMAPRO login page" loading="lazy">
+            <img src="assets/Sigmapro2.png" alt="SIGMAPRO commodity price monitoring dashboard, overview" loading="lazy">
+            <span class="view-tag">Click to view gallery →</span>
+          </div>
+          <div class="case-body">
+            <span class="case-tag">Government &amp; Forecasting</span>
+            <h3 class="case-title">Macroeconomic Forecasting<span style="color:var(--ink-soft); font-weight:500;"> SIGMAPRO</span></h3>
+            <p class="case-desc">SIGMAPRO helps analysts monitor commodity prices and generate forecasting insights to support data-driven decision making. The system tracks 21 commodities in a real-time dashboard with automatically updated MtM, YoY, and YtD metrics, complete with dynamic filtering by period, commodity, and price status. At its core, it uses the Prophet forecasting model to predict commodity price movements up to 12 months ahead, capturing trend and seasonality patterns, and extends this into automated inflation forecasting up to 6 months ahead with confidence intervals and probability distribution analysis. Analysts can fine-tune the Prophet model directly through the UI — adjusting changepoint prior scale, seasonality prior scale, and seasonality mode without writing code — with every change instantly reflected in the forecast, its visualization, and model performance metrics (MAPE &amp; R-Squared). The system also auto-generates human-readable trend interpretations, comparison tables, and exportable reports to streamline the analysis and reporting workflow.</p>
+            <div class="case-metrics">
+              <div><span class="m-num">21</span><span class="m-label">Commodities monitored</span></div>
+              <div><span class="m-num">12 mo.</span><span class="m-label">Price forecast horizon</span></div>
+              <div><span class="m-num">3.90%</span><span class="m-label">MAPE — model accuracy</span></div>
+            </div>
+            <div class="case-stack"><span>Python</span><span>Prophet</span><span>Flask</span><span>JavaScript</span><span>Laravel</span><span>MySQL</span><span>Data Visualization</span></div>
+            <div class="case-actions">
+              <button class="btn btn-ghost btn-sm preview-btn" data-preview="preview4">Preview gallery</button>
+              <span class="confidential-note">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+                Internal BPS system — confidential, not publicly accessible
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-card reveal">
+          <div class="case-media" data-preview="preview1">
+            <img src="assets/Looker1.png" alt="Vending Machine dashboard built in Looker Studio, overview page" loading="lazy">
+            <img src="assets/Looker2.png" alt="Vending Machine dashboard built in Looker Studio, second view" loading="lazy">
+            <span class="view-tag">Click to view gallery →</span>
+          </div>
+          <div class="case-body">
+            <span class="case-tag">Business Intelligence</span>
+            <h3 class="case-title">Vending Machine Sales Dashboard <span style="color:var(--ink-soft); font-weight:500;">(Looker Studio)</span></h3>
+            <p class="case-desc">An interactive BI dashboard built in Looker Studio with real-time sales insights, monthly trends, product category performance, location-based analytics, and payment method distribution — designed to support quick operational decisions.</p>
+            <div class="case-metrics">
+              <div><span class="m-num">$18.3K</span><span class="m-label">Total sales tracked</span></div>
+              <div><span class="m-num">9,481</span><span class="m-label">Units sold</span></div>
+              <div><span class="m-num">176</span><span class="m-label">Products covered</span></div>
+            </div>
+            <div class="case-stack"><span>Looker Studio</span><span>BI Reporting</span><span>Data Modeling</span></div>
+            <div class="case-actions">
+              <a class="btn btn-primary btn-sm" target="_blank" rel="noopener" href="https://lookerstudio.google.com/u/0/reporting/1c3bf34e-19b4-4bad-a4b9-bc01e515c8e9/page/p_jq0ynwgyfd?s=q8Sll22oicI">Open live dashboard </a>
+              <button class="btn btn-ghost btn-sm preview-btn" data-preview="preview1">Preview gallery</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-card reveal">
+          <div class="case-media" data-preview="preview2">
+            <img src="assets/VM1.png" alt="Custom vending machine dashboard built with HTML CSS JS, overview" loading="lazy">
+            <img src="assets/VM2.png" alt="Custom vending machine dashboard built with HTML CSS JS, detail view" loading="lazy">
+            <span class="view-tag">Click to view gallery →</span>
+          </div>
+          <div class="case-body">
+            <span class="case-tag">Front-End Engineering</span>
+            <h3 class="case-title">Vending Machine Sales Dashboard <span style="color:var(--ink-soft); font-weight:500;"></span></h3>
+            <p class="case-desc">The Vending Machine Sales Report 2022 Dashboard is a comprehensive, user-friendly tool designed to simplify the monitoring and analysis of vending machine sales throughout the year. This dashboard offers an intuitive interface, enabling users to effortlessly track sales data, identify trends, and make informed decisions to optimize their operations. Built from scratch with pure HTML, CSS and JavaScript — no frameworks.</p>
+            <div class="case-metrics">
+              <div><span class="m-num">0</span><span class="m-label">Frameworks used</span></div>
+              <div><span class="m-num">100%</span><span class="m-label">Responsive</span></div>
+              <div><span class="m-num">Live</span><span class="m-label">Filtering</span></div>
+            </div>
+            <div class="case-stack"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Chart rendering</span></div>
+            <div class="case-actions">
+              <a class="btn btn-primary btn-sm" target="_blank" rel="noopener" href="https://km-feb24-semarang-1.vercel.app/">Open live site </a>
+              <button class="btn btn-ghost btn-sm preview-btn" data-preview="preview2">Preview gallery</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-card reveal">
+          <div class="case-media" data-preview="preview3">
+            <img src="assets/Sunthai1.png" alt="Sun Thai Tea sales forecast dashboard, overview" loading="lazy">
+            <img src="assets/Sunthai2.png" alt="Sun Thai Tea sales forecast dashboard, detail view" loading="lazy">
+            <span class="view-tag">Click to view gallery →</span>
+          </div>
+          <div class="case-body">
+            <span class="case-tag">Forecasting &amp; Analytics</span>
+            <h3 class="case-title">Sun Thai Tea Sales Forecast Dashboard</h3>
+            <p class="case-desc">A web dashboard forecasting daily sales for Sun Thai Tea using the SARIMAX time-series model, with prediction charts, trend analysis, and turnover processing to support revenue planning.</p>
+            <div class="case-metrics">
+              <div><span class="m-num">2.58B</span><span class="m-label">IDR turnover analyzed</span></div>
+              <div><span class="m-num">977M</span><span class="m-label">IDR profit tracked</span></div>
+              <div><span class="m-num">SARIMAX</span><span class="m-label">Forecast model</span></div>
+            </div>
+            <div class="case-stack"><span>Time-series forecasting</span><span>SARIMAX</span><span>HTML/CSS/JS</span></div>
+            <div class="case-actions">
+              <a class="btn btn-primary btn-sm" target="_blank" rel="noopener" href="https://sales-forecasting-sunthaitea.vercel.app/index.html">Open live site </a>
+              <button class="btn btn-ghost btn-sm preview-btn" data-preview="preview3">Preview gallery</button>
+            </div>
+          </div>
+        </article>
+
+        <!--
+          ============================================================
+          TAMBAHKAN PROJECT BARU DI SINI
+          Salin satu blok "article.case-card.reveal" yang lengkap di atas
+          (dari pembuka sampai penutup), lalu ganti: gambar, judul,
+          deskripsi, metrics, stack, dan link.
+          ============================================================
+        -->
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container" style="text-align:center;">
+      <p class="eyebrow" style="justify-content:center;">Got a project in mind?</p>
+      <h2 class="section-title">Let's build something <em>data-driven</em>.</h2>
+      <div style="margin-top:24px;">
+        <a href="profile.html#contact" class="btn btn-primary">Contact me</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- MODAL -->
+<div id="modal" class="modal" aria-hidden="true">
+  <div class="modal-panel">
+    <button id="modal-close" class="modal-close" aria-label="Close preview">✕</button>
+    <h3 id="modal-title" class="modal-title">Project Preview</h3>
+    <div id="modal-body"></div>
+  </div>
+</div>
+
+<div class="preview-images" style="display:none;">
+  <div id="preview1">
+    <img src="assets/Looker1.png" alt="Looker Studio dashboard overview">
+    <img src="assets/Looker2.png" alt="Looker Studio dashboard detail">
+  </div>
+  <div id="preview2">
+    <img src="assets/VM1.png" alt="Custom dashboard overview">
+    <img src="assets/VM2.png" alt="Custom dashboard detail">
+  </div>
+  <div id="preview3">
+    <img src="assets/Sunthai1.png" alt="Sun Thai Tea dashboard overview">
+    <img src="assets/Sunthai2.png" alt="Sun Thai Tea dashboard detail">
+  </div>
+  <div id="preview4">
+    <img src="assets/Sigmapro1.png" alt="SIGMAPRO login page">
+    <img src="assets/Sigmapro2.png" alt="SIGMAPRO commodity monitoring dashboard overview">
+    <img src="assets/Sigmapro3.png" alt="SIGMAPRO price trend and top movers">
+    <img src="assets/Sigmapro4.png" alt="SIGMAPRO commodity price comparison table">
+    <img src="assets/Sigmapro5.png" alt="SIGMAPRO admin price forecast analysis panel">
+    <img src="assets/Sigmapro6.png" alt="SIGMAPRO Prophet hyperparameter tuning and forecast chart">
+    <img src="assets/Sigmapro7.png" alt="SIGMAPRO monthly forecast summary and trend interpretation">
+  </div>
+</div>
+
+<button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+<footer class="footer container">
+  <span>© <span id="year"></span> Putri Awaliyah Rahmah</span>
+  <div class="footer-links">
+    <a href="https://www.linkedin.com/in/putriawaliyahr/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="mailto:putriawaliyar@gmail.com">Email</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

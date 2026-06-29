@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Putri Awaliyah Rahmah — Data Analyst & FullStack Developer</title>
+<meta name="description" content="Portfolio of Putri Awaliyah Rahmah — Data Analyst and Full-Stack Developer specializing in forecasting systems, dashboards, and full-stack web apps." />
+
+<!-- Open Graph -->
+<meta property="og:title" content="Putri Awaliyah Rahmah — Portfolio" />
+<meta property="og:description" content="Data Analyst & Full-Stack Developer — forecasting systems, dashboards, and full-stack web apps." />
+<meta property="og:type" content="website" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  /* About section refinements */
+  .about-grid { grid-template-columns: 1.15fr 0.85fr; }
+  .about-copy .section-title { line-height: 1.22; margin-bottom: 18px; }
+  .about-copy .about-text {
+    text-align: justify;
+    text-justify: inter-word;
+    color: var(--ink-soft);
+    font-size: 1.02rem;
+    line-height: 1.75;
+    margin-bottom: 28px;
+  }
+  .skill-groups-card {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    padding: 32px 28px;
+    box-shadow: var(--shadow-soft);
+    display: grid;
+    gap: 26px;
+    text-align: center;
+  }
+  .skill-groups-card .skill-group-label { display: block; text-align: center; }
+  .skill-groups-card .skill-pills { justify-content: center; }
+  @media (max-width: 860px) {
+    .about-grid { grid-template-columns: 1fr; }
+  }
+</style>
+<link rel="icon" href="data:,">
+</head>
+<body>
+
+<header class="topbar">
+  <a href="index.html" class="brand">the<em> Portfolio</em></a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <nav class="nav" id="primaryNav">
+    <a href="index.html" class="active">Home</a>
+    <a href="project.html">Projects</a>
+    <a href="profile.html">About</a>
+    <a href="profile.html#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero container">
+    <div class="hero-grid">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Data Analyst &amp; FullStack Developer</p>
+        <h1 class="hero-name">Hi, I'm <span class="accent">Putri</span><br>Awaliyah Rahmah</h1>
+        <p class="hero-tagline">Make Data <em>Talk to You.</em></p>
+        <div class="hero-role">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10"/><path d="M12 20V4"/><path d="M20 20v-7"/></svg> Data Analytics</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="3 17 9 11 13 15 21 7"/><polyline points="15 7 21 7 21 13"/></svg> Forecasting</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="8 6 3 12 8 18"/><polyline points="16 6 21 12 16 18"/></svg> FullStack Development</span>
+        </div>
+        <p class="hero-desc">
+          Data tells a story—I build the systems that bring it to life. From intelligent web applications to analytics, 
+          forecasting, and automation, I create solutions that transform raw data into actionable insights, 
+          create intelligent solutions that transform raw data into actionable insights, from business analytics to economic forecasting, 
+          empowering smarter decisions and driving real impact.
+        </p>
+        <div class="hero-cta">
+          <a href="project.html" class="btn btn-primary">View my projects</a>
+          <a href="profile.html#contact" class="btn btn-ghost">Get in touch</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="portrait-frame">
+          <div class="deco" aria-hidden="true"></div>
+          <img src="assets/FormalProfile.jpg" alt="Portrait of Putri Awaliyah Rahmah" />
+          <div class="portrait-tag"><span class="dot"></span> Open to work</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT PREVIEW ============ -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="about-grid">
+        <div class="reveal about-copy">
+          <p class="eyebrow">About me</p>
+          <h2 class="section-title">Data tell stories. <em>I make sure they're heard.</em></h2>
+          <p class="about-text">
+            I believe great software isn't just about writing code—it's about helping people make better
+            decisions. That's why I build data-driven applications that combine full-stack development,
+            analytics, forecasting, and automation into technology that's intuitive, scalable, and delivers
+            measurable impact. Most recently, I worked as a full-stack developer on SIGMAPRO during my
+            internship at Badan Pusat Statistik Riau Province, building a web-based information system that
+            uses Prophet to forecast Pekanbaru's macroeconomic indicators. Alongside that, I've built
+            self-driven projects like a SARIMAX revenue forecasting model for Sun Thai Tea on more than
+            2.5 billion IDR in transaction data.
+          </p>
+          
+            <a href="profile.html" class="btn btn-ghost btn-center">More about me</a>
+          
+        </div>
+
+        <div class="reveal">
+          <div class="skill-groups-card">
+            <div>
+              <span class="skill-group-label">Data &amp; Analytics</span>
+              <div class="skill-pills">
+                <span class="skill-pill">Python</span>
+                <span class="skill-pill">SQL</span>
+                <span class="skill-pill">BigQuery</span>
+                <span class="skill-pill">Machine Learning</span>
+                <span class="skill-pill">Time Series Forecasting</span>
+                <span class="skill-pill">Data Visualization</span>
+              </div>
+            </div>
+            <div>
+              <span class="skill-group-label">Full-Stack Development</span>
+              <div class="skill-pills">
+                <span class="skill-pill">JavaScript</span>
+                <span class="skill-pill">Laravel</span>
+                <span class="skill-pill">HTML5</span>
+                <span class="skill-pill">CSS3</span>
+                <!-- <span class="skill-pill">REST APIs</span> -->
+              </div>
+            </div>
+            <div>
+              <span class="skill-group-label">Tools &amp; Platforms</span>
+              <div class="skill-pills">
+                <span class="skill-pill">QGIS</span>
+                <span class="skill-pill">Looker Studio</span>
+                <!-- <span class="skill-pill">Git</span> -->
+                <span class="skill-pill">GitHub</span>
+                <!-- <span class="skill-pill">Vercel</span> -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FEATURED PROJECTS ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Selected work</p>
+        <h2 class="section-title">Featured <em>projects</em></h2>
+        <p class="section-sub">A few dashboards and forecasting systems I've designed, built, and shipped end-to-end.</p>
+      </div>
+
+      <div class="projects-list">
+
+        <article class="case-card reveal">
+          <div class="case-media" data-preview="preview4">
+            <img src="assets/Sigmapro1.png" alt="SIGMAPRO login page" loading="lazy">
+            <img src="assets/Sigmapro2.png" alt="SIGMAPRO commodity price monitoring dashboard, overview" loading="lazy">
+            <span class="view-tag">Click to view gallery</span>
+          </div>
+          <div class="case-body">
+            <span class="case-tag">Government &amp; Forecasting</span>
+            <h3 class="case-title">SIGMAPRO <span style="color:var(--ink-soft); font-weight:500;">(BPS Riau Province)</span></h3>
+            <p class="case-desc">A web-based information system for BPS Riau Province that monitors 21 commodity prices in real time and uses the Prophet model to forecast price and inflation trends up to 12 months ahead.</p>
+            <div class="case-metrics">
+              <div><span class="m-num">21</span><span class="m-label">Commodities monitored</span></div>
+              <div><span class="m-num">12 mo.</span><span class="m-label">Price forecast horizon</span></div>
+              <div><span class="m-num">3.90%</span><span class="m-label">MAPE — model accuracy</span></div>
+            </div>
+            <div class="case-stack"><span>Python</span><span>Prophet</span><span>Flask</span><span>JavaScript</span><span>Laravel</span><span>MySQL</span><span>Data Visualization</span></div>
+            <div class="case-actions">
+              <button class="btn btn-ghost btn-sm preview-btn" data-preview="preview4">Preview gallery</button>
+              <span class="confidential-note">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+                Internal BPS system — confidential, not publicly accessible
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-card reveal">
+          <div class="case-media" data-preview="preview1">
+            <img src="assets/Looker1.png" alt="Vending Machine dashboard built in Looker Studio, overview page" loading="lazy">
+            <img src="assets/Looker2.png" alt="Vending Machine dashboard built in Looker Studio, second view" loading="lazy">
+            <span class="view-tag">Click to view gallery</span>
+          </div>
+          <div class="case-body">
+            <span class="case-tag">Business Intelligence</span>
+            <h3 class="case-title">Vending Machine Sales Dashboard <span style="color:var(--ink-soft); font-weight:500;">(Looker Studio)</span></h3>
+            <p class="case-desc">An interactive BI dashboard built in Looker Studio with real-time sales insights, monthly trends, product category performance, location-based analytics, and payment method distribution — designed to support quick operational decisions.</p>
+            <div class="case-metrics">
+              <div><span class="m-num">$18.3K</span><span class="m-label">Total sales tracked</span></div>
+              <div><span class="m-num">9,481</span><span class="m-label">Units sold</span></div>
+              <div><span class="m-num">176</span><span class="m-label">Products covered</span></div>
+            </div>
+            <div class="case-stack"><span>Looker Studio</span><span>BigQuery-style data</span><span>BI Reporting</span></div>
+            <div class="case-actions">
+              <a class="btn btn-primary btn-sm" target="_blank" rel="noopener" href="https://lookerstudio.google.com/u/0/reporting/1c3bf34e-19b4-4bad-a4b9-bc01e515c8e9/page/p_jq0ynwgyfd?s=q8Sll22oicI">Open live dashboard</a>
+              <button class="btn btn-ghost btn-sm preview-btn" data-preview="preview1">Preview gallery</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-card reveal">
+          <div class="case-media" data-preview="preview2">
+            <img src="assets/VM1.png" alt="Custom vending machine dashboard built with HTML CSS JS, overview" loading="lazy">
+            <img src="assets/VM2.png" alt="Custom vending machine dashboard built with HTML CSS JS, detail view" loading="lazy">
+            <span class="view-tag">Click to view gallery </span>
+          </div>
+          <div class="case-body">
+            <span class="case-tag">Front-End Engineering</span>
+            <h3 class="case-title">Vending Machine Sales Dashboard <span style="color:var(--ink-soft); font-weight:500;"></span></h3>
+            <p class="case-desc">The Vending Machine Sales Report 2022 Dashboard is a comprehensive, user-friendly tool designed to simplify the monitoring and analysis of vending machine sales throughout the year. This dashboard offers an intuitive interface, enabling users to effortlessly track sales data, identify trends, and make informed decisions to optimize their operations. Built from scratch with pure HTML, CSS and JavaScript — no frameworks.</p>
+            <div class="case-metrics">
+              <div><span class="m-num">0</span><span class="m-label">Frameworks used</span></div>
+              <div><span class="m-num">100%</span><span class="m-label">Responsive</span></div>
+              <div><span class="m-num">Live</span><span class="m-label">Filtering</span></div>
+            </div>
+            <div class="case-stack"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Chart rendering</span></div>
+            <div class="case-actions">
+              <a class="btn btn-primary btn-sm" target="_blank" rel="noopener" href="https://km-feb24-semarang-1.vercel.app/">Open live site</a>
+              <button class="btn btn-ghost btn-sm preview-btn" data-preview="preview2">Preview gallery</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-card reveal">
+          <div class="case-media" data-preview="preview3">
+            <img src="assets/Sunthai1.png" alt="Sun Thai Tea sales forecast dashboard, overview" loading="lazy">
+            <img src="assets/Sunthai2.png" alt="Sun Thai Tea sales forecast dashboard, detail view" loading="lazy">
+            <span class="view-tag">Click to view gallery</span>
+          </div>
+          <div class="case-body">
+            <span class="case-tag">Forecasting &amp; Analytics</span>
+            <h3 class="case-title">Sun Thai Tea Sales Forecast Dashboard</h3>
+            <p class="case-desc">A web dashboard forecasting daily sales for Sun Thai Tea using the SARIMAX time-series model, with prediction charts, trend analysis, and turnover processing to support revenue planning.</p>
+            <div class="case-metrics">
+              <div><span class="m-num">2.58B</span><span class="m-label">IDR turnover analyzed</span></div>
+              <div><span class="m-num">977M</span><span class="m-label">IDR profit tracked</span></div>
+              <div><span class="m-num">SARIMAX</span><span class="m-label">Forecast model</span></div>
+            </div>
+            <div class="case-stack"><span>Time-series forecasting</span><span>SARIMAX</span><span>HTML/CSS/JS</span></div>
+            <div class="case-actions">
+              <a class="btn btn-primary btn-sm" target="_blank" rel="noopener" href="https://sales-forecasting-sunthaitea.vercel.app/index.html">Open live site </a>
+              <button class="btn btn-ghost btn-sm preview-btn" data-preview="preview3">Preview gallery</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div style="text-align:center; margin-top:48px;">
+        <a href="project.html" class="btn btn-ghost">See all projects </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA STRIP ============ -->
+  <section class="section section-alt">
+    <div class="container" style="text-align:center;">
+      <p class="eyebrow" style="justify-content:center;">Let's work together</p>
+      <h2 class="section-title">Let's build something great together.<em> Get in touch.</em></h2>
+      <p class="section-sub" style="margin: 16px auto 0; text-align:center;">Open for freelance dashboards, data analysis, and web development work.</p>
+      <div style="margin-top:28px;">
+        <a href="profile.html#contact" class="btn btn-primary">Contact me</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- MODAL -->
+<div id="modal" class="modal" aria-hidden="true">
+  <div class="modal-panel">
+    <button id="modal-close" class="modal-close" aria-label="Close preview">✕</button>
+    <h3 id="modal-title" class="modal-title">Project Preview</h3>
+    <div id="modal-body"></div>
+  </div>
+</div>
+
+<div class="preview-images" style="display:none;">
+  <div id="preview1">
+    <img src="assets/Looker1.png" alt="Looker Studio dashboard overview">
+    <img src="assets/Looker2.png" alt="Looker Studio dashboard detail">
+  </div>
+  <div id="preview2">
+    <img src="assets/VM1.png" alt="Custom dashboard overview">
+    <img src="assets/VM2.png" alt="Custom dashboard detail">
+  </div>
+  <div id="preview3">
+    <img src="assets/Sunthai1.png" alt="Sun Thai Tea dashboard overview">
+    <img src="assets/Sunthai2.png" alt="Sun Thai Tea dashboard detail">
+  </div>
+  <div id="preview4">
+    <img src="assets/Sigmapro1.png" alt="SIGMAPRO login page">
+    <img src="assets/Sigmapro2.png" alt="SIGMAPRO commodity monitoring dashboard overview">
+    <img src="assets/Sigmapro3.png" alt="SIGMAPRO price trend and top movers">
+    <img src="assets/Sigmapro4.png" alt="SIGMAPRO commodity price comparison table">
+    <img src="assets/Sigmapro5.png" alt="SIGMAPRO admin price forecast analysis panel">
+    <img src="assets/Sigmapro6.png" alt="SIGMAPRO Prophet hyperparameter tuning and forecast chart">
+    <img src="assets/Sigmapro7.png" alt="SIGMAPRO monthly forecast summary and trend interpretation">
+  </div>
+</div>
+
+<button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+<footer class="footer container">
+  <span>© <span id="year"></span> Putri Awaliyah Rahmah</span>
+  <div class="footer-links">
+    <a class="icon-btn" href="https://www.linkedin.com/in/putriawaliyahr/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM7.12 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM8.9 20.45H5.34V9H8.9v11.45z"/></svg>
+    </a>
+    <a class="icon-btn" href="https://wa.me/6285258779483" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2.5C6.78 2.5 2.5 6.78 2.5 12.04c0 1.83.51 3.55 1.4 5.02L2.5 21.5l4.6-1.36a9.46 9.46 0 0 0 4.94 1.36c5.26 0 9.54-4.28 9.54-9.54S17.3 2.5 12.04 2.5zm0 17.3c-1.62 0-3.13-.46-4.41-1.27l-.32-.19-3.27.97.98-3.18-.21-.33a7.74 7.74 0 0 1-1.23-4.16c0-4.29 3.49-7.78 7.78-7.78 4.29 0 7.78 3.49 7.78 7.78s-3.49 7.78-7.78 7.78z"/><path d="M17.47 14.38c-.27-.14-1.6-.79-1.85-.88-.25-.09-.43-.14-.61.14-.18.27-.7.88-.86 1.06-.16.18-.32.2-.59.07-.27-.14-1.13-.42-2.15-1.33-.8-.71-1.33-1.59-1.49-1.86-.16-.27-.02-.42.13-.56.14-.14.32-.36.48-.54.16-.18.21-.31.32-.52.11-.2.05-.38-.04-.52-.09-.14-.61-1.47-.84-2.02-.22-.53-.45-.46-.61-.47-.16-.01-.34-.01-.52-.01-.18 0-.47.07-.72.34-.25.27-.95.93-.95 2.27 0 1.34.97 2.64 1.11 2.82.14.18 1.86 2.85 4.52 3.88 2.66 1.04 2.66.69 3.14.65.48-.04 1.6-.65 1.83-1.29.23-.63.23-1.17.16-1.29-.07-.11-.25-.18-.52-.32z"/></svg>
+    </a>
+    <a class="icon-btn" href="mailto:putriawaliyar@gmail.com" aria-label="Email" title="Email">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 6.5 11.2 12.6a1.4 1.4 0 0 0 1.6 0L20 6.5"/></svg>
+    </a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
